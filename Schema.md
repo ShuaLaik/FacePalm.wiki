@@ -42,11 +42,19 @@
 - `Id` is indexed, validates `uniqueness: true, presence: true`
 - `Link` is indexed, validates `uniqueness: true, presence: true`
 
-## `Notifications` Table
+## `Notifications` Table 
 | Column Name | Data_Type | Details |
 |---|---|---|
 |`Id`|Integer|Not Null, Unique|
-|
+|`Type`|String|Not Null|
+|`User_id`|Integer|Not Null|
+|`Link`|String|Not Null|
+- `Id` is indexed, validates `uniqueness: true, presence: true`
+- `Type` validates `presence: true`
+- `User_id` validates `presence: true`, belongs to one `User`
+- `Link` validates `presence: true`, belongs to a uswe 
+
+
 
 ## `Acquaintances` Table
 
