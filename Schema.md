@@ -19,8 +19,9 @@
 - `First Name` is indexed, validates `presence: true`
 - `Last Name` is indexed, validates `presence: true`
 - `Birthday` validates `presence: true`
-- `Profile_img_id` validates `presence: true`
+- `Profile_img_id` validates `presence: true`, is foreign key for `Images` table
 - `Session_token` is indexed, validates `presence: true, uniqueness: true`
+- Has many `Acquaintances` and `Posts`
 
 ## `Posts` Table
 
@@ -31,7 +32,7 @@
 |`Body`|Text|Not Null|
 |`TimeStamps`|Time|Not Null|
 - `Id` is indexed, validates `uniqueness: true, presence: true`
-- `User_id` is Indexed, validates `presence: true`
+- `User_id` is Indexed, validates `presence: true`, is foreign key for `Users` table
 - `Body` validates `presence: true`
 
 ## `Images` Table
@@ -51,10 +52,20 @@
 |`Link`|String|Not Null|
 - `Id` is indexed, validates `uniqueness: true, presence: true`
 - `Type` validates `presence: true`
-- `User_id` validates `presence: true`, belongs to one `User`
-- `Link` validates `presence: true`, belongs to a uswe 
+- `User_id` validates `presence: true`
+- `Link` validates `presence: true`, 
+- Belongs to one `User` through `User_id`
 
 
 
 ## `Acquaintances` Table
+| Column Name | Data_Type | Details |
+|---|---|---|
+|`Id`|Integer|Not Null, Unique, Primary Key|
+|`User_id`|Integer|Not Null|
+|`Aq_id`|Integer| Not Null|
+- `Id` is indexed, validates `uniqueness: true, presence: true`
+- `User_id` validates `presence: true`, foreign key for primary `User`
+- `Aq_id` validates `presence: true`, foreign key for Acquaintanced `User`
+
 
