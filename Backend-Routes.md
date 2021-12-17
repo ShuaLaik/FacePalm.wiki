@@ -1,7 +1,8 @@
 # HTML Endpoints
+  
+- `GET` `\` `staticpages#root`
 
-
-#API endpoints
+# API endpoints
 
 ## Users
 - `GET` `/api/user/:id` - Pulls up a `User` page
