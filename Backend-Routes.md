@@ -25,3 +25,5 @@
 
 
 ## Acquaintances 
+- `POST` `/users/:id/acquaintances` - Create a new `Acquaintance` relation 
+- `DESTROY` `/acquaintances/:id` - Delete an `Acquaintance` relation
