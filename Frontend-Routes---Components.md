@@ -12,7 +12,7 @@
             - Images Index
          
       
-- `/users/:userId'
+- `/users/:userId`
    - Profile
    - Acquaintance List
       - Acquaintance List Item
