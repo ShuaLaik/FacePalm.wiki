@@ -9,6 +9,7 @@ FacePalm is a clone of Facebook - a social media website where users can create 
 - Invalid log in info will redirect back to log in page
 - Invalid sign up info will render errors and prevent account creation
 
+
 ## 3. Comments and posts(2 Days)
 - Users will be able to create, edit, and destroy posts
 - User will be prevented from making post with invalid session token
@@ -16,10 +17,11 @@ FacePalm is a clone of Facebook - a social media website where users can create 
 - Users will be able to leave comments under posts
 - Users will be able to edit and destroy comments as well
 - Users will be able to reply to other User's comments
+- Guest, or 'Demo', account will be available for use
 
 ## 4. Acquaintances (2 days)
 - Users will be able to add other users as Acquaintances
-- not being someone's Acquaintance will hide posts until Acquaintanced
+- not being someone's Acquaintance will hide posts until Acquainted
 - Adding someone as a Acquaintance will send a friend request
 - Once accepted, you'll be able to see all of the Acquaintance's posts
 - Users will be able to remove Acquaintances
@@ -47,12 +49,12 @@ FacePalm is a clone of Facebook - a social media website where users can create 
 
 ## Groups
 - Users will be able to create groups and become Admin User of that group
-- Users will be able to invite Acquaintanced Users to groups
+- Users will be able to invite Acquainted Users to groups
 - Users will be able to make posts only fellow group members can see
 - Admin User of group will be able to remove other group members
 
 ## Private Messaging
-- User's will be able to privately message fellow Aquaintances
+- User's will be able to privately message fellow Acquaintances
 - Users will be able to block other Users from messaging them
 - User will be able to choose whether they want random User's to be able to message them
 
