@@ -40,7 +40,7 @@ FacePalm is a clone of Facebook - a social media website where users can create 
 
 # Bonus
 
-##Likes
+## Likes
 - Users will be able to like posts
 - Users will only be able to like a post once
 - Users will be able to unlike a post
