@@ -9,12 +9,10 @@ FacePalm is a clone of Facebook - a social media website where users can create 
 - Invalid log in info will redirect back to log in page
 - Invalid sign up info will render errors and prevent account creation
 
-## 3. Posts (1 Day)
+## 3. Comments && posts(2 Days)
 - Users will be able to create, edit, and destroy posts
 - User will be prevented from making post with invalid session token
 - Users will be able to post pictures
-
-## 4. Comments (1 Day)
 - Users will be able to leave comments under posts
 - Users will be able to edit and destroy comments as well
 - Users will be able to reply to other User's comments
