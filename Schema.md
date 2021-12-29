@@ -6,9 +6,11 @@
 |---|---|---|
 |`id`| Integer  | Not Null, Primary Key|  
 |`email`|String|Not Null, Unique, Indexed|   
-|`password_digest`|String|Not Null|   
-|`first Name`|String|Not Null, Indexed|   
-|`last Name`|String|Not Null, Indexed|   
+|`password_digest`|String|Not Null|
+|`bio`|String||   
+|`favorite_color
+|`first_name`|String|Not Null, Indexed|   
+|`last_name`|String|Not Null, Indexed|   
 |`birthday`|Date|Not Null|   
 |`profile_img_id`|Integer|Not Null|
 |`session_Token`|String|Not Null, Unique, Indexed|   
@@ -29,7 +31,7 @@
 |`id`|Integer|Not Null, Primary Key| 
 |`user_id`|Integer|Not Null, Indexed| 
 |`body`|Text|Not Null|
-|`timeStamps`|Time|Not Null|
+|`time_stamps`|Time|Not Null|
 - `user_id` is Indexed, validates `presence: true`, is foreign key for `Users` table
 - `body` validates `presence: true`
 
