@@ -1,71 +1,71 @@
 # Schema
 
-## `Users` Table
+## `users` Table
 
 | Column Name  | Data_Type  | Details  |   
 |---|---|---|
 |`id`| Integer  | Not Null, Unique, Primary Key|  
 |`email`|String|Not Null, Unique, Indexed|   
 |`password_digest`|String|Not Null|   
-|`First Name`|String|Not Null, Indexed|   
-|`Last Name`|String|Not Null, Indexed|   
-|`Birthday`|Date|Not Null|   
-|`Profile_img_id`|String|Not Null|
-|`Session_Token`|String|Not Null, Unique, Indexed|   
+|`first Name`|String|Not Null, Indexed|   
+|`last Name`|String|Not Null, Indexed|   
+|`birthday`|Date|Not Null|   
+|`profile_img_id`|Integer|Not Null|
+|`session_Token`|String|Not Null, Unique, Indexed|   
 
-- `Id` is indexed, validates `uniqueness: true, presence: true`
-- `Email` is indexed, validates `uniqueness: true, presence true`
-- `Password_digest` validates `presence: true`
-- `First Name` is indexed, validates `presence: true`
-- `Last Name` is indexed, validates `presence: true`
-- `Birthday` validates `presence: true`
-- `Profile_img_id` validates `presence: true`, is foreign key for `Images` table
-- `Session_token` is indexed, validates `presence: true, uniqueness: true`
-- Has many `Acquaintances` and `Posts`
+- `id` is indexed, validates `uniqueness: true, presence: true`
+- `email` is indexed, validates `uniqueness: true, presence true`
+- `password_digest` validates `presence: true`
+- `first Name` is indexed, validates `presence: true`
+- `last Name` is indexed, validates `presence: true`
+- `birthday` validates `presence: true`
+- `profile_img_id` validates `presence: true`, is foreign key for `Images` table
+- `session_token` is indexed, validates `presence: true, uniqueness: true`
+- Has many `acquaintances` and `posts`
 
-## `Posts` Table
+## `posts` Table
 
 | Column Name  | Data_Type  | Details  
 |---|---|---|
-|`Id`|Integer|Not Null, Unique, Primary Key| 
-|`User_id`|Integer|Not Null, Indexed| 
-|`Body`|Text|Not Null|
-|`TimeStamps`|Time|Not Null|
-- `Id` is indexed, validates `uniqueness: true, presence: true`
-- `User_id` is Indexed, validates `presence: true`, is foreign key for `Users` table
-- `Body` validates `presence: true`
+|`id`|Integer|Not Null, Unique, Primary Key| 
+|`user_id`|Integer|Not Null, Indexed| 
+|`body`|Text|Not Null|
+|`timeStamps`|Time|Not Null|
+- `id` is indexed, validates `uniqueness: true, presence: true`
+- `user_id` is Indexed, validates `presence: true`, is foreign key for `Users` table
+- `body` validates `presence: true`
 
-## `Images` Table
+## `images` Table
 | Column Name  | Data_Type  | Details |
 |---|---|---|
-|`Id`|Integer|Not Null, Unique, Primary Key|   
-|`Link`|String|Indexed, Not Null|
-- `Id` is indexed, validates `uniqueness: true, presence: true`
-- `Link` is indexed, validates `uniqueness: true, presence: true`
+|`id`|Integer|Not Null, Unique, Primary Key|   
+|`link`|String|Indexed, Not Null|
+- `id` is indexed, validates `uniqueness: true, presence: true`
+- `link` is indexed, validates `uniqueness: true, presence: true`
 
-## `Notifications` Table 
+## `notifications` Table 
 | Column Name | Data_Type | Details |
 |---|---|---|
-|`Id`|Integer|Not Null, Unique|
-|`Type`|String|Not Null|
-|`User_id`|Integer|Not Null|
-|`Link`|String|Not Null|
-- `Id` is indexed, validates `uniqueness: true, presence: true`
-- `Type` validates `presence: true`
-- `User_id` validates `presence: true`
-- `Link` validates `presence: true`, 
-- Belongs to one `User` through `User_id`
+|`id`|Integer|Not Null, Unique|
+|`type`|String|Not Null|
+|`user_id`|Integer|Not Null|
+|`link`|String|Not Null|
+- `id` is indexed, validates `uniqueness: true, presence: true`
+- `type` validates `presence: true`
+- `user_id` validates `presence: true`
+- `link` validates `presence: true`, 
+- Belongs to one `user` through `user_id`
 
 
 
-## `Acquaintances` Table
+## `acquaintances` Table
 | Column Name | Data_Type | Details |
 |---|---|---|
-|`Id`|Integer|Not Null, Unique, Primary Key|
-|`User_id`|Integer|Not Null|
-|`Aq_id`|Integer| Not Null|
-- `Id` is indexed, validates `uniqueness: true, presence: true`
-- `User_id` validates `presence: true`, foreign key for primary `User`
-- `Aq_id` validates `presence: true`, foreign key for Acquaintanced `User`
+|`id`|Integer|Not Null, Unique, Primary Key|
+|`user_id`|Integer|Not Null|
+|`aq_id`|Integer| Not Null|
+- `id` is indexed, validates `uniqueness: true, presence: true`
+- `user_id` validates `presence: true`, foreign key for primary `user`
+- `aq_id` validates `presence: true`, foreign key for acquainted `user`
 
 
