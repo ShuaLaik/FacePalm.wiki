@@ -2,7 +2,7 @@ FacePalm is a clone of Facebook - a social media website where users can create 
 
 ## 1. Hosting on Heroku (0.5 Days)
 
-## 2. Authentication (2 Days)
+## 2. User Auth (2 Days)
 - Log in/Sign up will be functioning, and will persist log in state is user chooses
 - User will be prevented from accessing most functionality unless logged in
 - User will be able to fill in fields for their profile, such as name, birthday, etc.
