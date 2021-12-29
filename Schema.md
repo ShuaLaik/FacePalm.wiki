@@ -8,7 +8,7 @@
 |`email`|String|Not Null, Unique, Indexed|   
 |`password_digest`|String|Not Null|
 |`bio`|String||   
-|`favorite_color
+|`favorite_color`|String||
 |`first_name`|String|Not Null, Indexed|   
 |`last_name`|String|Not Null, Indexed|   
 |`birthday`|Date|Not Null|   
